@@ -6,7 +6,7 @@ ENV TZ="$TZ"
 # Versions exactes (reproductibilité). Pour changer :
 #   docker build --build-arg CLAUDE_CODE_VERSION=x.y.z --build-arg MISE_VERSION=vYYYY.M.P -t claudeus .devcontainer
 # (ou : CLAUDE_CODE_VERSION=x.y.z claudeus <projet>, après `docker rmi claudeus`)
-ARG CLAUDE_CODE_VERSION=2.1.325
+ARG CLAUDE_CODE_VERSION=2.1.358
 ARG MISE_VERSION=v2026.11.9
 # Sommes SHA-256 du binaire mise pour MISE_VERSION (copiées de SHASUMS256.txt de la release).
 # Si vous changez MISE_VERSION, changez aussi ces deux valeurs : le build échoue sinon.
